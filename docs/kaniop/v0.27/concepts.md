@@ -1,5 +1,5 @@
 ---
-kaniop_repo_ref: v0.27.0
+kaniop_repo_ref: v0.27.1
 title: Concepts
 weight: 11000
 indent: true
