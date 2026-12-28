@@ -1,5 +1,5 @@
 ---
-kaniop_repo_ref: v0.27.1
+kaniop_repo_ref: v0.27.2
 title: Project Analysis
 weight: 52000
 ---

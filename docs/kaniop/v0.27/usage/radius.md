@@ -1,5 +1,5 @@
 ---
-kaniop_repo_ref: v0.27.1
+kaniop_repo_ref: v0.27.2
 title: RADIUS Servers
 weight: 34000
 indent: true
@@ -55,7 +55,7 @@ RADIUS passwords (those stay in Kanidm, see [Users and RADIUS passwords](#users-
 ## Example
 
 The generated reference, with every option documented, is
-[`examples/radius-server.yaml`](https://github.com/pando85/kaniop/blob/v0.27.1/examples/radius-server.yaml).
+[`examples/radius-server.yaml`](https://github.com/pando85/kaniop/blob/v0.27.2/examples/radius-server.yaml).
 A complete working set, in the `network` namespace:
 
 ```yaml
