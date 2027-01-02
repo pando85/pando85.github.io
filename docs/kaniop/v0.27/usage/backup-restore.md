@@ -1,5 +1,5 @@
 ---
-kaniop_repo_ref: v0.27.2
+kaniop_repo_ref: v0.27.3
 title: Backup and Restore (Experimental)
 weight: 30500
 indent: true

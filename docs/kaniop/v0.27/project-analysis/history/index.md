@@ -1,5 +1,5 @@
 ---
-kaniop_repo_ref: v0.27.2
+kaniop_repo_ref: v0.27.3
 title: Historical Snapshots
 weight: 55000
 indent: true
